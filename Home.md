@@ -2,6 +2,7 @@ Bienvenue dans le Wiki d'Analyse !
 <p align="justify">
 Vous trouverez ci-dessous des liens vers les téléchargements des installateurs d'Analyse. Prenez bien sûr celui qui correspond à votre système d'exploitation ! Vous trouverez également un lien vers l'aide en ligne ainsi que des petites vidéos qui pourront vous aider pour bien démarrer avec Analyse. La dernière rubrique regroupe des questions fréquemment posées.
 </p>
+
 Installateurs :
 
 * MacIntel
