@@ -28,7 +28,7 @@ Questions fréquentes :
 * Si Analyse ne démarre plus, que dois-je faire pour retrouver une version fonctionnelle tout en conservant mon travail ?
 * Pourquoi ne puis-je pas modifier les fonctions de la librairie ?
 * Comment créer mes propres fonctions ?
-* Si je dois réinstaller Analyse, comment puis-je récupérer ma librairie d'extension de fonctions ?
+* Si je dois réinstaller Analyse, comment puis-je récupérer ma librairie d'extension ?
 * Comment supprimer Analyse de mon ordinateur ?
 * Comment créer un ticket ?
 * Le wiki d'Analyse (ce site web) est mal affiché dans mon navigateur. Que dois-je faire ?
