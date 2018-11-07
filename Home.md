@@ -26,12 +26,12 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 * [Si je ne sais pas programmer en Matlab, ai-je un intérêt à utiliser Analyse ?](#si-je-ne-sais-pas-programmer-en-matlab-ai-je-un-intérêt-à-utiliser-analyse-)
 * [Si je sais programmer en Matlab, ai-je un intérêt à utiliser Analyse ?](#si-je-sais-programmer-en-matlab-ai-je-un-intérêt-à-utiliser-analyse-)
 * [Où dois-je installer Analyse et comment puis-je organiser mon travail ?](#où-dois-je-installer-analyse-et-comment-puis-je-organiser-mon-travail-)
-* [Si Analyse ne démarre plus, que dois-je faire pour retrouver une version fonctionnelle tout en conservant mon travail ?](si-analyse-ne-démarre-plus-que-dois-je-faire-pour-retrouver-une-version-fonctionnelle-tout-en-conservant-mon travail-)
-* [Pourquoi ne puis-je pas modifier les fonctions de la librairie ?](pourquoi-ne-puis-je-pas-modifier-les-fonctions-de-la-librairie-)
-* [Comment créer mes propres fonctions ?](comment-créer-mes-propres-fonctions-)
-* [Si je dois réinstaller Analyse, comment puis-je récupérer ma librairie d'extension ?](si-je-dois-réinstaller-analyse-comment-puis-je-récupérer-ma-librairie-dextension-)
-* [Comment supprimer Analyse de mon ordinateur ?](comment-supprimer-analyse-de-mon-ordinateur-)
-* [Comment créer un ticket ?](comment-créer-un-ticket-)
+* [Si Analyse ne démarre plus, que dois-je faire pour retrouver une version fonctionnelle tout en conservant mon travail ?](#si-analyse-ne-démarre-plus-que-dois-je-faire-pour-retrouver-une-version-fonctionnelle-tout-en-conservant-mon-travail-)
+* [Pourquoi ne puis-je pas modifier les fonctions de la librairie ?](#pourquoi-ne-puis-je-pas-modifier-les-fonctions-de-la-librairie-)
+* [Comment créer mes propres fonctions ?](#comment-créer-mes-propres-fonctions-)
+* [Si je dois réinstaller Analyse, comment puis-je récupérer ma librairie d'extension de fonctions ?](#si-je-dois-réinstaller-analyse-comment-puis-je-récupérer-ma-librairie-dextension-de-fonctions-)
+* [Comment supprimer Analyse de mon ordinateur ?](#comment-supprimer-analyse-de-mon-ordinateur-)
+* [Comment créer un ticket ?](#comment-créer-un-ticket-)
 
 ### Qu'est-ce que Analyse ?
 <p align="justify">Analyse est un logiciel de traitement de série temporelle 2D. Il vous permet de lire des données issues de divers systèmes d'acquisition. Il vous permet également de les visualiser, bien sûr de les traiter mais aussi d'exporter les données traitées. Il s'appuie sur un moteur mathématique tel que Matlab ou Octave et sur la librairie graphique multiplateforme SWT/JFace. Analyse est extensible aussi bien en importation de fichier de données qu'en traitement et qu'en exportation de données. Vous pouvez allez voir la présentation dans l'aide en ligne pour plus d'informations.</p>
