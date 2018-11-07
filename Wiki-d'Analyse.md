@@ -33,7 +33,8 @@ Questions fréquentes :
 * Comment créer un ticket ?
 * Le wiki d'Analyse (ce site web) est mal affiché dans mon navigateur. Que dois-je faire ?
 
-Qu'est-ce que Analyse ?
+<b>Qu'est-ce que Analyse ?</b>
+
 Analyse est un logiciel de traitement de série temporelle 2D. Il vous permet de lire des données issues de divers systèmes d'acquisition. Il vous permet également de les visualiser, bien sûr de les traiter mais aussi d'exporter les données traitées. Il s'appuie sur un moteur mathématique tel que Matlab ou Octave et sur la librairie graphique multiplateforme SWT/JFace. Analyse est extensible aussi bien en importation de fichier de données qu'en traitement et qu'en exportation de données. Vous pouvez allez voir la présentation dans l'aide en ligne pour plus d'informations.
 Si je ne sais pas programmer en Matlab, ai-je un intérêt à utiliser Analyse ?
 Si vous avez besoin de faire du traitement de données et que vous ne voulez pas entendre parler de Matlab, Octave, Scilab ou autres ; Analyse est clairement fait pour vous : vous profiterez d'une interface graphique agréable et d'une bibliothèque de fonctions maintenues. Si vous ne connaissez pas Matlab et que vous devez vous lancer dans le traitement programmé de données, Analyse peut être un outil qui répondra à vos besoins et qui pourra vous aider à aborder Matlab en douceur. Mais si vous ne faites pas de traitement de données, Analyse ne peut rien pour vous !
