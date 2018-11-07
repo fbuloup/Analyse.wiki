@@ -25,7 +25,7 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 * [Qu'est-ce que Analyse ?](#quest-ce-que-analyse-)
 * [Si je ne sais pas programmer en Matlab, ai-je un intérêt à utiliser Analyse ?](#si-je-ne-sais-pas-programmer-en-matlab-ai-je-un-intérêt-à-utiliser-analyse-)
 * [Si je sais programmer en Matlab, ai-je un intérêt à utiliser Analyse ?](#si-je-sais-programmer-en-matlab-ai-je-un-intérêt-à-utiliser-analyse-)
-* [Où dois-je installer Analyse et comment puis-je organiser mon travail ?](#Q4)
+* [Où dois-je installer Analyse et comment puis-je organiser mon travail ?](#où-dois-je-installer-analyse-et-comment-puis-je-organiser-mon-travail-)
 * Si Analyse ne démarre plus, que dois-je faire pour retrouver une version fonctionnelle tout en conservant mon travail ?
 * Pourquoi ne puis-je pas modifier les fonctions de la librairie ?
 * Comment créer mes propres fonctions ?
