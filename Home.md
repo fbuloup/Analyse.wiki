@@ -61,4 +61,4 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 <p align="justify">Supprimez tout simplement le répertoire qui contient Analyse. Si vous avez des répertoires de travail, n'oubliez pas non plus de les mettre à la corbeille.</p>
 
 ### Comment créer un ticket ?
-<p align="justify">Si vous avez un problème avec Analyse vous pouvez créer un ticket pour le décrire. Pour ce faire, il vous suffit de cliquer sur l'onglet <b>Issue</b> en haut à gauche de cette page puis de cliquer sur le bouton <b>New Issue</b>. Une nouvelle page fait alors apparaître un formulaire vous permettant de décrire votre problème ; donnez en un résumé et décrivez le le plus précisément possible.</p>
+<p align="justify">Si vous avez un problème avec Analyse vous pouvez créer un ticket pour le décrire. Pour ce faire, il vous suffit de cliquer sur l'onglet <b>Issue</b> en haut à gauche de cette page puis de cliquer sur le bouton <b>New Issue</b>. Une nouvelle page fait alors apparaître un formulaire vous permettant de décrire votre problème : décrivez le le plus précisément possible.</p>
