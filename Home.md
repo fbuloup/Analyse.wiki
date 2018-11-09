@@ -11,7 +11,10 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 <b>Installateurs :</b>
 
-* [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg) ```diff -RED ```
+* [~~MacIntel~~](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg) ```diff -RED ```
+```diff
+- Cassé pour l'instant !
+```
 * [Windows (JAWIN)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWSStartAnalyseInstaller.zip)
 * [Windows 64 (JACOB)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
 * [Linux](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)
