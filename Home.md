@@ -11,7 +11,7 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 <b>Installateurs :</b>
 
-* [~~MacIntel~~](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg) ```diff -RED ```
+* [~~MacIntel~~](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 ```diff
 - Cassé pour l'instant !
 ```
