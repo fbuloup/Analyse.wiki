@@ -12,7 +12,7 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 sudo spctl --master-disable
 
 - Puis exécuter celle-ci une fois l'image montée :
-sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/
+sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalyseInstaller.app
 ```
 * [Windows (JAWIN)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWSStartAnalyseInstaller.zip)
 * [Windows 64 (JACOB)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
