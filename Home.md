@@ -5,9 +5,11 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 <b>Installateurs :</b>
 
-* [~~MacIntel~~](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
+* [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 ```diff
-- Cassé pour l'instant !
+-- Pour
+sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer
+sudo spctl --master-disable
 ```
 * [Windows (JAWIN)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWSStartAnalyseInstaller.zip)
 * [Windows 64 (JACOB)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
