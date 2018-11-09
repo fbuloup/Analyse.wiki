@@ -7,11 +7,11 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 * [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 ```diff
-- Pour pouvoir installer Analyse il vous faudra exécuter cette ligne de commande dans un terminal 
-- AVANT de monter l'image disque :
+- Pour pouvoir installer Analyse il vous faudra exécuter cette ligne de 
+- commande dans un terminal AVANT de monter l'image disque :
 sudo spctl --master-disable
 
-Puis celle-ci une fois l'image montée :
+- Puis exécuter celle-ci une fois l'image montée :
 sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/
 ```
 * [Windows (JAWIN)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWSStartAnalyseInstaller.zip)
