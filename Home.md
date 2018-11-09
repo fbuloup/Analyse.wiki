@@ -13,6 +13,9 @@ sudo spctl --master-disable
 
 - Puis exécuter celle-ci une fois l'image montée :
 sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalyseInstaller.app
+
+- Une fois l'installation terminée, vous pouvez réactiver GateKeeper :
+sudo spctl --master-enable
 ```
 * [Windows (JAWIN)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWSStartAnalyseInstaller.zip)
 * [Windows 64 (JACOB)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
