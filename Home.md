@@ -3,7 +3,7 @@ Bienvenue dans le Wiki d'Analyse !
 Vous trouverez ci-dessous des liens vers les téléchargements des installateurs d'Analyse. Prenez bien sûr celui qui correspond à votre système d'exploitation ! Vous trouverez également un lien vers l'aide en ligne ainsi que des petites vidéos qui pourront vous aider pour bien démarrer avec Analyse. La dernière rubrique regroupe des questions fréquemment posées.
 </p>
 
-<b>Installateurs :</b>
+## Installateurs
 
 <b><u><i>Remarque pour l'installation sur MacOSX :</i></u></b>
 
@@ -12,7 +12,7 @@ Pour pouvoir installer Analyse, il vous faudra désactiver GateKeeper avec cette
   sudo spctl --master-disable
 </p>
 
-Puis exécuter celle-ci une fois l'image montée :
+Puis exécuter cette commande une fois l'image montée :
 <p align="center">
   sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalyseInstaller.app
 </p>
@@ -22,14 +22,15 @@ Et enfin, une fois l'installation terminée, vous pouvez réactiver GateKeeper :
   sudo spctl --master-enable
 </p>
 
+Voici la liste des installateurs :
 * [MacOSX](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 * [Windows](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
 * [Linux](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)
 
-<b>Aide en ligne :</b>
+## Aide en ligne :
 [cliquez sur ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
 
-<b>Vidéos :</b>
+## Vidéos :
 
 * [Installer Analyse - 1'03''](http://www.laps.univ-mrs.fr/buloup/documents/AnalyseInstaller.mov)
 * [Démarrage rapide - 6'16''](http://www.laps.univ-mrs.fr/buloup/documents/Quickstart.mov)
