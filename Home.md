@@ -7,7 +7,7 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 <i>Remarque pour l'installation sur MacOSX<i>
 
-![Not+yet+implemented](https://placehold.it/15/FFFFFF/FF0000&text=Not+yet+implemented)
+![Not+yet+implemented](https://placehold.it/15/000000/FF0000&text=Not+yet+implemented)
 
 * [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 ```diff
