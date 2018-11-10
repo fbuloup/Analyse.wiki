@@ -27,8 +27,8 @@ Voici la liste des installateurs :
 * [Windows](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
 * [Linux](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)
 
-## Aide en ligne :
-[cliquez sur ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
+## Aide en ligne : cliquez sur [ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
+
 
 ## Vidéos :
 
