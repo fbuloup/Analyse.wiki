@@ -3,9 +3,6 @@ Bienvenue dans le Wiki d'Analyse !
 Vous trouverez ci-dessous des liens vers les téléchargements des installateurs d'Analyse. Prenez bien sûr celui qui correspond à votre système d'exploitation ! Vous trouverez également un lien vers l'aide en ligne ainsi que des petites vidéos qui pourront vous aider pour bien démarrer avec Analyse. La dernière rubrique regroupe des questions fréquemment posées.
 </p>
 
-<b>Aide en ligne :</b>
-[cliquez sur ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
-
 <b>Installateurs :</b>
 
 * [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
@@ -23,6 +20,9 @@ sudo spctl --master-enable
 * [Windows (JAWIN)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWSStartAnalyseInstaller.zip)
 * [Windows 64 (JACOB)](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
 * [Linux](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)
+
+<b>Aide en ligne :</b>
+[cliquez sur ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
 
 <b>Vidéos :</b>
 
