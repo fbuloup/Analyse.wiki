@@ -5,23 +5,25 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 <b>Installateurs :</b>
 
-<i>Remarque pour l'installation sur MacOSX<i>
+<b><u><i>Remarque pour l'installation sur MacOSX :</i></u></b>
 
-![Not+yet+implemented](https://placehold.it/600x80/000000/FF0000&text=Pour+pouvoir+installer+Analyse,+il+vous+faudra+exécuter+cette+ligne+de)
+Pour pouvoir installer Analyse, il vous faudra désactiver GateKeeper avec cette ligne de commande, lancée dans un terminal **AVANT** de monter l'image disque :
+<p align="center">
+  sudo spctl --master-disable
+</p>
 
-* [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
-```diff
-- Pour pouvoir installer Analyse il vous faudra exécuter cette ligne de 
-- commande dans un terminal AVANT de monter l'image disque :
-sudo spctl --master-disable
+Puis exécuter celle-ci une fois l'image montée :
+<p align="center">
+  sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalyseInstaller.app
+</p>
 
-- Puis exécuter celle-ci une fois l'image montée :
-sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalyseInstaller.app
+Et enfin, une fois l'installation terminée, vous pouvez réactiver GateKeeper :
+<p align="center">
+  sudo spctl --master-enable
+</p>
 
-- Une fois l'installation terminée, vous pouvez réactiver GateKeeper :
-sudo spctl --master-enable
-```
-* [Windows 64](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
+* [MacOSX](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
+* [Windows](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
 * [Linux](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)
 
 <b>Aide en ligne :</b>
