@@ -5,6 +5,10 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 <b>Installateurs :</b>
 
+<i>Remarque pour l'installation sur MacOSX<i>
+
+![Status: **Not yet implemented**](http://placehold.it/350x65/FF0000/FFFF00.png&text=Not+yet+implemented)
+
 * [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 ```diff
 - Pour pouvoir installer Analyse il vous faudra exécuter cette ligne de 
