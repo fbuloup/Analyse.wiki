@@ -6,8 +6,8 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 ## Installateurs
 
 <b><u><i>Remarque pour l'installation sur MacOSX :</i></u></b>
-
-Pour pouvoir installer Analyse, il vous faudra désactiver GateKeeper avec cette ligne de commande, lancée dans un terminal **AVANT** de monter l'image disque :
+<p align="justify">
+Pour pouvoir installer Analyse, il vous faudra désactiver GateKeeper avec cette ligne de commande, lancée dans un terminal, <b>AVANT</b> de monter l'image disque :</p>
 <p align="center">
   sudo spctl --master-disable
 </p>
