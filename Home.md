@@ -7,7 +7,7 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 
 <i>Remarque pour l'installation sur MacOSX<i>
 
-![Not+yet+implemented](https://placehold.it/600x80/000000/FF0000&text=Not+yet+implemented)
+![Not+yet+implemented](https://placehold.it/600x80/000000/FF0000&text=Pour+pouvoir+installer+Analyse,+il+vous+faudra+exécuter+cette+ligne+de)
 
 * [MacIntel](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 ```diff
