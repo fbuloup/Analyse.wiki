@@ -4,7 +4,7 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 </p>
 
 <b>Aide en ligne :</b>
-[Cliquez sur ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
+[cliquez sur ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
 
 <b>Installateurs :</b>
 
