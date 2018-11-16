@@ -23,10 +23,10 @@ Et enfin, une fois l'installation terminée, vous pouvez réactiver GateKeeper :
 </p>
 
 Voici la liste des installateurs : en maintenance !
-<!--
+
 * [MacOSX](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 * [Windows](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
-* [Linux](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)
+<!--* [Linux](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)
 -->
 
 ## Aide en ligne : cliquez sur [ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
