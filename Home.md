@@ -22,7 +22,7 @@ Et enfin, une fois l'installation terminée, vous pouvez réactiver GateKeeper :
   sudo spctl --master-enable
 </p>
 
-Voici la liste des installateurs : en maintenance !
+Voici la liste des installateurs :
 
 * [MacOSX](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 * [Windows](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
