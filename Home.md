@@ -26,7 +26,7 @@ Voici la liste des installateurs :
 
 * [MacOSX](http://www.laps.univ-mrs.fr/buloup/documents/OSXIntelStartAnalyseInstaller.dmg)
 * [Windows 64bits](http://www.laps.univ-mrs.fr/buloup/documents/WINDOWS64StartAnalyseInstaller.zip)
-* [Linux 64bits](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar)( lancer l'installateur dans un terminal)
+* [Linux 64bits](http://www.laps.univ-mrs.fr/buloup/documents/LINUXgtkStartAnalyseInstaller.tar) (lancer l'installateur dans un terminal)
 
 ## Aide en ligne : cliquez sur [ce lien](http://node37960-infobul.mircloud.host/analyseHelp/application)
 
