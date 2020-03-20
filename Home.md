@@ -13,10 +13,10 @@ Pour pouvoir installer Analyse, il vous faudra peut-être désactiver GateKeeper
 </p>
 
 Puis exécuter cette commande une fois l'image montée :
-<p align="center">
-  sudo xattr -d com.apple.quarantine OSXIntelStartAnalyseInstaller.dmg
-  sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalyseInstaller.app
-</p>
+```bash
+sudo xattr -d com.apple.quarantine OSXIntelStartAnalyseInstaller.dmg
+sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalyseInstaller.app
+```
 
 Et enfin, une fois l'installation terminée, vous pouvez réactiver GateKeeper :
 <p align="center">
