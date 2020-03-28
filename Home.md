@@ -8,6 +8,7 @@ Vous trouverez ci-dessous des liens vers les téléchargements des installateurs
 <b><u><i>Remarque pour l'installation sur MacOSX :</i></u></b>
 <p align="justify">
 Pour pouvoir installer Analyse, il vous faudra peut-être désactiver GateKeeper avec cette ligne de commande, lancée dans un terminal, <b>AVANT</b> de monter l'image disque :</p>
+
 ```bash
   sudo spctl --master-disable
 ```
@@ -19,6 +20,7 @@ sudo xattr -r -d com.apple.quarantine /Volumes/OSX_Analyse_Installer/startAnalys
 ```
 
 Et enfin, une fois l'installation terminée, vous pouvez réactiver GateKeeper :
+
 ```bash
   sudo spctl --master-enable
 ```
